@@ -19,6 +19,7 @@ Project URL:
 - personal.blog: https://roadmap.sh/projects/personal-blog
 - weather.api: https://roadmap.sh/projects/weather-api-wrapper-service
 - bloggin.platform.api: https://roadmap.sh/projects/blogging-platform-api
+- todo.list.api: https://roadmap.sh/projects/todo-list-api
 
 ## Daftar Project
 
@@ -37,6 +38,7 @@ Project URL:
 | [personal.blog](./personal.blog) ([project page](https://roadmap.sh/projects/personal-blog)) | Aplikasi web blog pribadi (Express + EJS). Pengunjung bisa membaca artikel, sedangkan admin (Basic Auth) bisa menambah, mengubah, dan menghapus artikel. Artikel disimpan sebagai file JSON. |
 | [weather.api](./weather.api) ([project page](https://roadmap.sh/projects/weather-api-wrapper-service)) | API cuaca Node.js (Express) yang membungkus Visual Crossing: endpoint `GET /weather/:city` mengembalikan kondisi saat ini dan prakiraan 7 hari. Hasil di-cache di Redis agar permintaan berulang tidak memanggil API asli, dan dilindungi rate limiting. |
 | [bloggin.platform.api](./bloggin.platform.api) ([project page](https://roadmap.sh/projects/blogging-platform-api)) | REST API Node.js (Express + MySQL) untuk platform blog pribadi: tambah, lihat, ubah (`PATCH`), dan hapus post, serta pencarian dengan `?term=` pada title, content, dan category. Dilengkapi validasi request, penanganan error terpusat, dan migrasi database lewat `npm run migrate`. |
+| [todo.list.api](./todo.list.api) ([project page](https://roadmap.sh/projects/todo-list-api)) | REST API Node.js (Express + MySQL + Knex) untuk daftar todo dengan autentikasi: registrasi dan login (bcrypt + JWT), serta CRUD todo yang hanya bisa diakses pemiliknya, dengan pagination dan filter status. Dilengkapi validasi request (zod), penanganan error terpusat, dan migrasi database lewat `npm run migrate`. |
 
 Setiap project berada di foldernya masing-masing dan memiliki `README.md` sendiri yang menjelaskan cara instalasi dan penggunaan.
 
