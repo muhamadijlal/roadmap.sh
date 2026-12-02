@@ -1,5 +1,8 @@
 import express from "express";
 import db from "./src/config/db.js";
+import { errorHandler, notFound } from "./src/middlewares/error.middleware.js";
+import authRoutes from "./src/routes/auth.route.js";
+import todoRoutes from "./src/routes/todo.route.js";
 
 // Format response standar:
 //   sukses: { data }
@@ -21,5 +24,15 @@ app.get("/api/health", async (_, res) => {
     });
   }
 });
+
+// ROUTES: Auth
+app.use("/api/v1/auth", authRoutes);
+
+// ROUTES: Todo
+app.use("/api/v1/todos", todoRoutes);
+
+// Harus paling akhir
+app.use(notFound);
+app.use(errorHandler);
 
 export default app;
